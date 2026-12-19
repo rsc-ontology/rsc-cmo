@@ -16,6 +16,11 @@ http://purl.obolibrary.org/obo/OBI_0001061   # microwave synthesis system
 http://purl.obolibrary.org/obo/OBI_0001138   # X-ray source
 http://purl.obolibrary.org/obo/OBI_0001631   # electron microscopy imaging assay
 http://purl.obolibrary.org/obo/OBI_0003097   # liquid chromatography mass spectrometry assay --> uses as def source CHMO_0000524 
+http://purl.obolibrary.org/obo/OBI_0003854   # light microscopy assay
+http://purl.obolibrary.org/obo/OBI_0003855   # fluorescence microscopy assay
+http://purl.obolibrary.org/obo/OBI_0003856   # fluorescence laser scanning microscopy assay
+http://purl.obolibrary.org/obo/OBI_0003857   # confocal fluorescence microscopy assay
+http://purl.obolibrary.org/obo/OBI_0003930   # liquid chromatography-tandem mass spectrometry assay
 http://purl.obolibrary.org/obo/OBI_0302886   # centrifugation
 http://purl.obolibrary.org/obo/OBI_0302888   # washing
 http://purl.obolibrary.org/obo/OBI_0302893   # storage
