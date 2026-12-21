@@ -4090,7 +4090,7 @@ AnnotationAssertion(oboInOwl:id obo:CHMO_0000088 "CHMO:0000088")
 AnnotationAssertion(rdfs:label obo:CHMO_0000088 "obsolete fluorescence laser scanning microscopy")
 AnnotationAssertion(owl:deprecated obo:CHMO_0000088 "true"^^xsd:boolean)
 
-# Class: obo:CHMO_0000089 (confocal fluorescence microscopy assay)
+# Class: obo:CHMO_0000089 (obsolete confocal laser scanning microscopy)
 
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "https://doi.org/10.1039/b807581f") obo:IAO_0000115 obo:CHMO_0000089 "OBSOLETE. Microscopy where the specimen can be made to fluoresce (emit energy as visible light) by scanning a gas (Ar or Kr) laser spot of specific wavelength over its surface and using a spatial pinhole to eliminate out-of-focus fluorescence.")
 AnnotationAssertion(obo:IAO_0000116 obo:CHMO_0000089 "Historically, OBI adopted this term from CHMO, by adding it to its assay template TSV instead of importing it. While CHMO (as an OBI extension) also merged external terms into its OWL file instead of using owl:imports this was not caught as a problem. But, when CHMO switched to an ODK edit workflow (properly using owl:import) this circular dependency got surfaced. To resolve this and establish clear ownership, the term was migrated as is to OBI with a new IRI (OBI:0003857). See also this corresponding issue: https://github.com/obi-ontology/obi/issues/1952")
@@ -4238,7 +4238,7 @@ AnnotationAssertion(oboInOwl:id obo:CHMO_0000101 "CHMO:0000101")
 AnnotationAssertion(rdfs:label obo:CHMO_0000101 "scanning ion microscopy")
 SubClassOf(obo:CHMO_0000101 obo:CHMO_0000097)
 
-# Class: obo:CHMO_0000102 (light microscopy assay)
+# Class: obo:CHMO_0000102 (obsolete optical microscopy)
 
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "https://orcid.org/0000-0002-0640-0422") obo:IAO_0000115 obo:CHMO_0000102 "OBSOLETE. Microscopy where the specimen is illuminated with visible light and a system of lenses is used to produce an image.")
 AnnotationAssertion(obo:IAO_0000116 obo:CHMO_0000102 "Historically, OBI adopted this term from CHMO, by adding it to its assay template TSV instead of importing it. While CHMO (as an OBI extension) also merged external terms into its OWL file instead of using owl:imports this was not caught as a problem. But, when CHMO switched to an ODK edit workflow (properly using owl:import) this circular dependency got surfaced. To resolve this and establish clear ownership, the term was migrated as is to OBI with a new IRI (OBI:0003854). See also this corresponding issue: https://github.com/obi-ontology/obi/issues/1952")
